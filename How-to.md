@@ -43,3 +43,17 @@ Click <kbd>Ctrl</kbd>+<kbd>C</kbd>.
 * Connection type: Standard (Socket Listen)
 * Host: localhost
 * Port: 9009
+
+## To develop quickly (if you write code, then it is automatically reloaded):
+
+In a console:
+
+```bash
+gradle build --continuous
+```
+
+and another console:
+
+```bash
+gradle bootRun
+```
